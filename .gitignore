@@ -1,0 +1,23 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (only used for the optional unit tests)
+node_modules/
+
+# Local scratch files — never commit vault exports or real backups
+*.svault
+*.log
+pwcheck.tmp.mjs
+
+# End-to-end test artifacts (screenshots, captured logs)
+tests/e2e/shots/

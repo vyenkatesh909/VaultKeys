@@ -1,0 +1,33 @@
+{
+  "name": "VaultKeys — Private encrypted vault",
+  "short_name": "VaultKeys",
+  "description": "A private, local-first vault that groups logins by service, with bank details and secure notes. Encrypted on your device with your master password.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07110e",
+  "theme_color": "#07110e",
+  "categories": ["productivity", "security", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="VaultKeys">
+  <rect width="48" height="48" rx="13" fill="#9ff0c0"/>
+  <path d="M24 8.5 36 13.2v8.4c0 7-4.5 12-12 15-7.5-3-12-8-12-15v-8.4L24 8.5Z" fill="#07110e"/>
+  <circle cx="24" cy="21" r="3.1" fill="#9ff0c0"/>
+  <path d="M22.3 23h3.4l1 7.2h-5.4L22.3 23Z" fill="#9ff0c0"/>
+</svg>
